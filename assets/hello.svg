@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="328" height="40" viewBox="0 0 82 10">
+<title>Hey, I'm Egor</title>
+<style>
+.ink{fill:#113a52}.prompt{fill:#098070}.cursor{fill:#cf6811}
+@media(prefers-color-scheme:dark){.ink{fill:#e2f5ff}.prompt{fill:#88efcf}.cursor{fill:#ffcb64}}
+</style>
+<path class="prompt" d="M0 2h1v1h-1ZM1 3h1v1h-1ZM2 4h1v1h-1ZM1 5h1v1h-1ZM0 6h1v1h-1Z"/>
+<path class="ink" d="M9 1h1v1h-1ZM13 1h1v1h-1ZM9 2h1v1h-1ZM13 2h1v1h-1ZM9 3h1v1h-1ZM13 3h1v1h-1ZM9 4h1v1h-1ZM10 4h1v1h-1ZM11 4h1v1h-1ZM12 4h1v1h-1ZM13 4h1v1h-1ZM9 5h1v1h-1ZM13 5h1v1h-1ZM9 6h1v1h-1ZM13 6h1v1h-1ZM9 7h1v1h-1ZM13 7h1v1h-1Z"/>
+<path class="ink" d="M16 3h1v1h-1ZM17 3h1v1h-1ZM18 3h1v1h-1ZM15 4h1v1h-1ZM19 4h1v1h-1ZM15 5h1v1h-1ZM16 5h1v1h-1ZM17 5h1v1h-1ZM18 5h1v1h-1ZM19 5h1v1h-1ZM15 6h1v1h-1ZM16 7h1v1h-1ZM17 7h1v1h-1ZM18 7h1v1h-1ZM19 7h1v1h-1Z"/>
+<path class="ink" d="M21 3h1v1h-1ZM25 3h1v1h-1ZM21 4h1v1h-1ZM25 4h1v1h-1ZM21 5h1v1h-1ZM25 5h1v1h-1ZM22 6h1v1h-1ZM23 6h1v1h-1ZM24 6h1v1h-1ZM25 6h1v1h-1ZM25 7h1v1h-1ZM22 8h1v1h-1ZM23 8h1v1h-1ZM24 8h1v1h-1Z"/>
+<path class="ink" d="M28 6h1v1h-1ZM29 6h1v1h-1ZM28 7h1v1h-1ZM29 7h1v1h-1ZM28 8h1v1h-1Z"/>
+<path class="ink" d="M33 1h1v1h-1ZM34 1h1v1h-1ZM35 1h1v1h-1ZM36 1h1v1h-1ZM37 1h1v1h-1ZM35 2h1v1h-1ZM35 3h1v1h-1ZM35 4h1v1h-1ZM35 5h1v1h-1ZM35 6h1v1h-1ZM33 7h1v1h-1ZM34 7h1v1h-1ZM35 7h1v1h-1ZM36 7h1v1h-1ZM37 7h1v1h-1Z"/>
+<path class="ink" d="M40 1h1v1h-1ZM41 1h1v1h-1ZM40 2h1v1h-1ZM41 2h1v1h-1ZM40 3h1v1h-1Z"/>
+<path class="ink" d="M42 3h1v1h-1ZM43 3h1v1h-1ZM45 3h1v1h-1ZM42 4h1v1h-1ZM44 4h1v1h-1ZM46 4h1v1h-1ZM42 5h1v1h-1ZM44 5h1v1h-1ZM46 5h1v1h-1ZM42 6h1v1h-1ZM44 6h1v1h-1ZM46 6h1v1h-1ZM42 7h1v1h-1ZM44 7h1v1h-1ZM46 7h1v1h-1Z"/>
+<path class="ink" d="M51 1h1v1h-1ZM52 1h1v1h-1ZM53 1h1v1h-1ZM54 1h1v1h-1ZM55 1h1v1h-1ZM51 2h1v1h-1ZM51 3h1v1h-1ZM51 4h1v1h-1ZM52 4h1v1h-1ZM53 4h1v1h-1ZM54 4h1v1h-1ZM51 5h1v1h-1ZM51 6h1v1h-1ZM51 7h1v1h-1ZM52 7h1v1h-1ZM53 7h1v1h-1ZM54 7h1v1h-1ZM55 7h1v1h-1Z"/>
+<path class="ink" d="M58 3h1v1h-1ZM59 3h1v1h-1ZM60 3h1v1h-1ZM61 3h1v1h-1ZM57 4h1v1h-1ZM61 4h1v1h-1ZM57 5h1v1h-1ZM61 5h1v1h-1ZM58 6h1v1h-1ZM59 6h1v1h-1ZM60 6h1v1h-1ZM61 6h1v1h-1ZM61 7h1v1h-1ZM58 8h1v1h-1ZM59 8h1v1h-1ZM60 8h1v1h-1Z"/>
+<path class="ink" d="M64 3h1v1h-1ZM65 3h1v1h-1ZM66 3h1v1h-1ZM63 4h1v1h-1ZM67 4h1v1h-1ZM63 5h1v1h-1ZM67 5h1v1h-1ZM63 6h1v1h-1ZM67 6h1v1h-1ZM64 7h1v1h-1ZM65 7h1v1h-1ZM66 7h1v1h-1Z"/>
+<path class="ink" d="M69 3h1v1h-1ZM71 3h1v1h-1ZM72 3h1v1h-1ZM69 4h1v1h-1ZM70 4h1v1h-1ZM73 4h1v1h-1ZM69 5h1v1h-1ZM69 6h1v1h-1ZM69 7h1v1h-1Z"/>
+<rect class="cursor" x="76" y="7" width="5" height="1"/>
+</svg>

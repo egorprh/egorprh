@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="864" height="226" viewBox="0 0 864 226">
+<title>egorprh · GitHub contributions · 2025-12-21 — 2026-12-26</title>
+<style>
+@keyframes fly{from{transform:translateX(-96px)}to{transform:translateX(884px)}}
+@keyframes bob{50%{transform:translateY(-8px)}}
+@keyframes spin{50%{transform:scaleY(.25)}}
+@media (prefers-reduced-motion:no-preference){
+#plane{animation:fly 14s -5s linear infinite}
+#body{animation:bob 3s ease-in-out infinite}
+#prop{transform-origin:74px 21px;animation:spin .18s infinite}
+}
+</style>
+<defs>
+<pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse" x="10" y="106"><rect width="12" height="12" rx="2" fill="#204660"/></pattern>
+<path id="cloud" fill="#416580" d="M0 16h8V8h12V0h20v8h8v8h12v4H0Z"/>
+</defs>
+<rect width="864" height="226" rx="12" fill="#102c44"/>
+<path fill="#183952" d="M0 12Q0 0 12 0H852Q864 0 864 12V40H0Z"/>
+<g font-family="monospace" font-size="21" font-weight="bold"><text x="16" y="27" fill="#88efcf">&gt; egorprh ./flight</text><text x="844" text-anchor="end" y="27" fill="#fff1d2">21.12.25 — 26.12.26</text></g>
+<use href="#cloud" x="57" y="55"/><use href="#cloud" x="439" y="73"/><use href="#cloud" x="675" y="50"/>
+<rect x="10" y="106" width="844" height="108" fill="url(#grid)"/>
+<rect x="10" y="106" width="12" height="12" rx="2" fill="#46a5a9"/>
+<rect x="10" y="122" width="12" height="12" rx="2" fill="#46a5a9"/>
+<rect x="74" y="154" width="12" height="12" rx="2" fill="#46a5a9"/>
+<rect x="74" y="186" width="12" height="12" rx="2" fill="#63d9b8"/>
+<rect x="90" y="138" width="12" height="12" rx="2" fill="#46a5a9"/>
+<rect x="106" y="170" width="12" height="12" rx="2" fill="#46a5a9"/>
+<rect x="122" y="106" width="12" height="12" rx="2" fill="#46a5a9"/>
+<rect x="122" y="138" width="12" height="12" rx="2" fill="#46a5a9"/>
+<rect x="122" y="186" width="12" height="12" rx="2" fill="#46a5a9"/>
+<rect x="122" y="202" width="12" height="12" rx="2" fill="#63d9b8"/>
+<rect x="138" y="154" width="12" height="12" rx="2" fill="#46a5a9"/>
+<rect x="154" y="154" width="12" height="12" rx="2" fill="#46a5a9"/>
+<rect x="154" y="186" width="12" height="12" rx="2" fill="#46a5a9"/>
+<rect x="234" y="106" width="12" height="12" rx="2" fill="#46a5a9"/>
+<rect x="250" y="170" width="12" height="12" rx="2" fill="#46a5a9"/>
+<rect x="746" y="186" width="12" height="12" rx="2" fill="#63d9b8"/>
+<rect x="746" y="202" width="12" height="12" rx="2" fill="#63d9b8"/>
+<rect x="810" y="154" width="12" height="12" rx="2" fill="#46a5a9"/>
+<rect x="810" y="202" width="12" height="12" rx="2" fill="#acf7c9"/>
+<rect x="842" y="106" width="12" height="12" rx="2" fill="#46a5a9"/>
+<rect x="842" y="186" width="12" height="12" rx="2" fill="#ffcb64"/>
+<rect x="842" y="202" width="12" height="12" rx="2" fill="#ffcb64"/>
+<g transform="translate(0 53)"><g id="plane" transform="translate(304 0)"><g id="body">
+<path stroke="#bcebe6" stroke-width="3" stroke-dasharray="10 10" d="M-112 22H0"/>
+<path fill="#65dfbe" d="M0 4h8v6h4v8h21V8h22v4h5v5h9v13H28v-4H0Z"/>
+<path fill="#102c44" d="M37 11h7v7h-7Zm10 0h6v3h4v4H47Z"/>
+<path fill="#fff1cc" d="M18 4h37v5H18ZM8 20h57v3H8Zm26 10h4v6h-4Zm20 0h4v6h-4ZM19 36h48v-3h5v5h-6v3H19Z"/>
+<path fill="#ffc352" d="M65 16h6v14h-6Z"/><rect id="prop" x="73" y="6" width="4" height="32" fill="#fff0cb"/>
+</g></g></g></svg>

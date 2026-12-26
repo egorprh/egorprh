@@ -2,7 +2,7 @@
 
 # ![Hey, I'm Egor](assets/hello.svg)
 
-**Web developer for 7 years · AI builder · Codex enthusiast**
+**Web developer from 2019 · TeamLead · AI builder · Adept of the Codex**
 
 I build learning platforms with Moodle, write Telegram bots and Mini Apps, and use AI to make tools for developers.
 
